@@ -12,6 +12,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Show repo layout
+        run: |
+          ls -la
+          ls -la app
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
